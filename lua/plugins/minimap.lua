@@ -7,7 +7,7 @@ return {
   -- Optional. You can also set your own keybindings
   keys = {
     -- Global Minimap Controls
-    { "<leader>nm", "<cmd>Neominimap Toggle<cr>", desc = "Toggle global minimap" },
+    { "<leader>mt", "<cmd>Neominimap Toggle<cr>", desc = "Toggle global minimap" },
     { "<leader>no", "<cmd>Neominimap Enable<cr>", desc = "Enable global minimap" },
     { "<leader>nc", "<cmd>Neominimap Disable<cr>", desc = "Disable global minimap" },
     { "<leader>nr", "<cmd>Neominimap Refresh<cr>", desc = "Refresh global minimap" },
