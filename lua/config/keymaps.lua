@@ -42,3 +42,13 @@ vim.api.nvim_create_autocmd("FileType", {
 if vim.bo.filetype == "norg" then
   setup_norg_keymaps(0)
 end
+
+-- Clear multiple cursor mode
+vim.keymap.set(
+  "n",
+  "<leader>a",
+  "<Cmd>nohlsearch<Bar>diffupdate"
+    .. '<Bar>call nvim_buf_clear_namespace(0, nvim_create_namespace("nvim.multicursor"), 0, -1)'
+    .. "<Bar>normal! <C-L><CR>",
+  { desc = "Clear multicursors / redraw" }
+)
